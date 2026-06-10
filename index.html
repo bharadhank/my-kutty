@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>சுபாஷினி 💙 இனிய பிறந்தநாள் வாழ்த்துக்கள்</title>
+    <meta name="description" content="சுபாஷினிக்கான பிறந்தநாள் வாழ்த்துக்கள் மற்றும் காதல் வெளிப்பாடு">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kavivanar&family=Mukta+Malar:wght@400;600;700&family=Tiro+Tamil&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="hero-bg"></div>
+    <div class="hero-gradient"></div>
+    <div id="particles"></div>
+    <div id="hearts-container"></div>
+    
+    <!-- Music Player -->
+    <audio id="bg-music" loop>
+        <!-- A placeholder for romantic music. Note: Autoplay might be blocked by browsers until user interaction -->
+        <source src="https://cdn.pixabay.com/download/audio/2022/05/16/audio_19cb2b6e15.mp3?filename=romantic-piano-110024.mp3" type="audio/mpeg">
+    </audio>
+    <button id="music-toggle" class="music-btn glass-btn">
+        <span>🎵</span>
+    </button>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero min-vh-100 flex-center flex-col">
+            <h1 class="main-title glow-text">சுபாஷினி 💙</h1>
+            <div class="typing-container">
+                <span id="typing-text" class="typing-text"></span><span class="cursor">|</span>
+            </div>
+            <div class="scroll-indicator">
+                <span>கீழே செல்லவும்</span>
+                <div class="arrow-down"></div>
+            </div>
+        </section>
+
+        <!-- Birthday Message Card -->
+        <section class="section flex-center reveal">
+            <div class="glass-card bday-card rotating-border">
+                <div class="card-content flex-col flex-center text-center">
+                    <h2 class="gold-text">இனிய பிறந்தநாள் வாழ்த்துக்கள்</h2>
+                    <p class="content-text kavivanar">
+                        என் அன்பே சுபாஷினி,<br>
+                        உன் பிறந்தநாள் அன்று உன் முகத்தில் தோன்றும் புன்னகை தான் என் வாழ்வின் மிகப்பெரிய மகிழ்ச்சி. நீ என் வாழ்க்கையில் வந்த பிறகு ஒவ்வொரு நாளும் அழகாக மாறிவிட்டது. இந்த பிறந்தநாள் உன் வாழ்வில் எல்லா சந்தோஷங்களையும் கொண்டுவர வேண்டும் என்று மனதார வாழ்த்துகிறேன்.
+                    </p>
+                    <div class="rose-petals-decor">🌹 ✨ 🌹</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Love Poem Section -->
+        <section class="section flex-center reveal parallax-section">
+            <div class="glass-card poem-card">
+                <div class="card-content text-center">
+                    <h2 class="royal-text mb-4">என் காதல் கவிதை</h2>
+                    <div class="poem-text tiro-tamil">
+                        <p class="fade-line">நிலவை பார்த்தேன்...</p>
+                        <p class="fade-line">அதில் உன் முகம் தெரிந்தது...</p>
+                        <br>
+                        <p class="fade-line">மலர்களை பார்த்தேன்...</p>
+                        <p class="fade-line">அதில் உன் புன்னகை தெரிந்தது...</p>
+                        <br>
+                        <p class="fade-line">என் இதயம் துடிக்கும் ஒவ்வொரு நொடியும்</p>
+                        <p class="fade-line">உன் பெயரை மட்டுமே உச்சரிக்கிறது...</p>
+                        <br>
+                        <p class="fade-line">சுபாஷினி...</p>
+                        <p class="fade-line">என் வாழ்நாள் முழுவதும்</p>
+                        <p class="fade-line">உன்னுடன் பயணிக்க ஆசைப்படுகிறேன்...</p>
+                        <br>
+                        <p class="fade-line gold-text bold heartbeat">நான் உன்னை மனதார காதலிக்கிறேன் 💙</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Love Letter Animation -->
+        <section class="section flex-center reveal">
+            <div class="envelope-container" id="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-body">
+                    <div class="heart-seal">💙</div>
+                </div>
+                <div class="letter glass-card text-center">
+                    <h3 class="kavivanar gold-text">என் காதலிக்கு...</h3>
+                    <p class="mukta">உன்னை பார்த்த முதல் நாளே என் இதயம் உன்னிடம் தொலைந்துவிட்டது. நீயே என் உலகம்.</p>
+                </div>
+            </div>
+            <p class="hint-text mt-4">கடிதத்தை திறக்க தொடவும்</p>
+        </section>
+
+        <!-- Proposal Section -->
+        <section class="section flex-center flex-col reveal proposal-section">
+            <button id="proposal-btn" class="proposal-btn slide-shine">
+                என் காதலை ஏற்றுக்கொள்வாயா? 💙
+            </button>
+        </section>
+
+        <!-- Final Celebration Section (Hidden initially) -->
+        <section id="final-section" class="final-section flex-center flex-col hidden">
+            <h1 class="glow-text text-center pulse-animation">சுபாஷினி 💙</h1>
+            <p class="final-msg text-center kavivanar">
+                நீ என் வாழ்க்கையின் மிக அழகான பரிசு...<br>
+                இனிய பிறந்தநாள் வாழ்த்துக்கள்...<br>
+                நான் உன்னை காதலிக்கிறேன் 💙
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p class="footer-text">என்றும் உன்னை நேசிப்பவன் 💙</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
